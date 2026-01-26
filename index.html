@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>guess the number</title>
+</head>
+<body>
+    <h1>hádej číslo</h1>
+    
+    <div class="game-section">
+        <p>hádej číslo mezi 1 a 100</p>
+        <div id="guessForm">
+            <input type="text" id="guessInput" class="guessInput" placeholder="Zadej číslo">
+            <button type="button" id="guessBtn">Hádat</button>
+        </div>
+        <p id="message" class="message"></p>
+        <p id="attempts" class="attempts"></p>
+        <button id="newBtn" class="newBtn" style="display: none;">new number</button>
+    </div>
+
+    <div class="history-section">
+        <h2>historie her</h2>
+        <ul id="historyList" class="historyList"></ul>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
