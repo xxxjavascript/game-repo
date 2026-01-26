@@ -1,0 +1,124 @@
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: #5f7795;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  margin: 0;
+}
+
+h1 {
+  color: #ffffff;
+  font-size: 48px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.game-section {
+  background: #ffffff;
+  width: min(760px, 95%);
+  border-radius: 14px;
+  box-shadow: 3px 5px rgba(6,18,34,0.45);
+  padding: 28px 30px;
+  display: block;
+  margin: 8px auto;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.history-section {
+  width: min(760px, 95%);
+  margin: 12px auto;
+  padding: 18px 22px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.06);
+  color: #ffffff;
+  box-shadow: 2px 5px rgba(6,18,34,0.18);
+  margin-top: 30px;
+}
+
+div#guessForm {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.guessInput {
+  flex: 0 1 320px;
+  min-width: 150px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #d6dbe0;
+  font-size: 16px;
+  width: 100%;
+  max-width: 400px;
+}
+
+button {
+  padding: 11px 18px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform .12s, box-shadow .12s;
+  background: #245799;
+  color: #ffffff;
+  box-shadow: 0 2px 5px rgba(43,90,150,0.25);
+  border: none;
+}
+
+button:hover {
+  transform: translateY(-4px);
+}
+
+.newBtn {
+  display: inline-block;
+  margin-top: 12px;
+  background: #245799;
+  display: block;
+  margin: 20px auto 0 auto;
+}
+
+.message { 
+  margin-top: 10px; 
+  font-weight: 600; 
+  color: #245799; 
+}
+
+.attempts { 
+  font-size: 14px; 
+  color: #363f46; 
+}
+
+.historyList { 
+  list-style: none; 
+  margin-top: 8px;
+  padding: 0;
+}
+
+.historyList li {
+  background: rgba(255,255,255,0.15);
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+h2 {
+  color: #ffffff;
+  margin-top: 0;
+}
+
+@media (max-width: 560px) {
+  h1 { font-size: 30px; margin-bottom: 12px; }
+  div#guessForm { gap: 8px; }
+  #guessInput { flex-basis: 100%; }
+  button { width: 100%; }
+  #newBtn { width: 140px; margin: 12px auto 0; display: block; }
+  h2 { text-align: center; }
+}
